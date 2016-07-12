@@ -13,7 +13,7 @@ Examples:
 * theme-night
 
 Config keys:
-* offsetBoundingBox = offsetX,offsetY
+* offsetBoundingBox = offsetX,offsetY <a name="offsetBoundingBox"></a>
     * Offsets the where the starting co-ordinates can come from the edges of the main image
     * Specifed as a percentage of the dimensions of the image provided, however do not put the % character there
 * mode = default
@@ -36,3 +36,24 @@ Config keys:
     * A hexadecimal colour code for the desired background colour
     * Much like with the colors option, do not prefix the colours with the '#' character
 
+#### Triangles
+Works by picking a random co-ordinate then making triangles in random directions that are joined together
+Examples:
+* theme-forest
+
+Config-keys:
+* offsetBoundingBox = offsetX,offsetY
+    * [Explanation in default theme](#offsetBoundingBox)
+* mode = triangles
+* sideSizes = size1,size2,size3
+    * Sizes of the sides of the triangles
+* triangles = int
+    * Amount of triangles to be made, however it is possible not all will be visible as they may overlap
+* bg = color
+    * A hexadecimal colour code for the desired background colour
+		* Do not prefix colours with the '#' character
+* colors = color1,color2,...
+    * A comma seperated list of the hexadecimal colours of the triangles
+		* Do not prefix with the '#' character
+* joined = True
+		* Just set this to `True`, it being false hasn't been implemented yet
