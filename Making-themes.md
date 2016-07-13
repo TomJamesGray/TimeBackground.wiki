@@ -51,9 +51,10 @@ Config-keys:
     * Amount of triangles to be made, however it is possible not all will be visible as they may overlap
 * bg = color
     * A hexadecimal colour code for the desired background colour
-		* Do not prefix colours with the '#' character
+    * Do not prefix colours with the '#' character
 * colors = color1,color2,...
     * A comma seperated list of the hexadecimal colours of the triangles
-		* Do not prefix with the '#' character
-* joined = True
-		* Just set this to `True`, it being false hasn't been implemented yet
+    * Do not prefix with the '#' character
+* joined = int
+    * Specifies whether the triangles should be joined together or not
+    * 0 means triangles will not be joined, 1 means triangles will be joined
