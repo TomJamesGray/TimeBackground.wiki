@@ -11,13 +11,13 @@ The program can be invoked either by calling `python main.py` or running it afte
 
 The basic syntax is:
 ```
-./main.py width height -s --theme=theme-name 
+./main.py width height fileName -s --theme=theme-name 
 ```
 * Width and height are required 
 * The `-s` flag means that super-sampling is enabled, this should act as a basic form of anti-aliasing
 * The `--theme=` flag specifies the theme that is going to be used, found in the `config.ini` file, if this flag is not used the default theme will be used (theme-default)
 
-For example to make a image 1920x1080px using the theme "night" you would run:
+For example to make a image 1920x1080px using the theme "night" and saving the image as night.png you would run:
 ```
-./main.py 1920 1080 --theme=theme-night
+./main.py 1920 1080 night.png --theme=theme-night
 ```
